@@ -122,16 +122,23 @@
     "teacher": "dr inż. Majewski, M"
    },
    {
-    "date": "2027-01-07",
+    "date": "2027-01-13",
     "end": "13:00",
     "room": "D-10 319",
     "start": "10:45",
     "teacher": "dr inż. Majewski, M"
    },
    {
-    "date": "2027-01-13",
+    "date": "2027-01-20",
     "end": "13:00",
     "room": "D-10 319",
+    "start": "10:45",
+    "teacher": "dr inż. Majewski, M"
+   },
+   {
+    "date": "2027-01-20",
+    "end": "13:00",
+    "room": "D-10 sala_wirtualna",
     "start": "10:45",
     "teacher": "dr inż. Majewski, M"
    }
@@ -1265,7 +1272,7 @@
     "teacher": "dr inż. Majewski, M"
    },
    {
-    "date": "2027-01-05",
+    "date": "2027-01-12",
     "end": "17:15",
     "room": "D-10 204",
     "start": "15:45",
@@ -1302,7 +1309,7 @@
     "teacher": "dr inż. Majewski, M"
    },
    {
-    "date": "2027-01-07",
+    "date": "2027-01-14",
     "end": "17:15",
     "room": "D-10 204",
     "start": "15:45",
